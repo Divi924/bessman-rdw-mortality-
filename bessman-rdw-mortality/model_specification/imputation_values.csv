@@ -1,0 +1,7 @@
+Covariate,Value (model scale),Back-transformed
+age10,7.1,71 years
+Hemoglobin,10.5,10.5 g/dL
+log_Creatinine,0.09531,1.1 mg/dL
+log_Bilirubin,-0.693147,0.5 mg/dL
+Albumin,3.4,3.4 g/dL
+log_INR,0.182322,1.2

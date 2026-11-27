@@ -1,0 +1,27 @@
+# ---- data: never commit patient-level data (PhysioNet DUA) ----
+data/*
+!data/README.md
+*.csv
+*.csv.gz
+*.zip
+*.xpt
+*.XPT
+*.dat
+*.parquet
+eicu/
+nhanes_raw/
+results/
+# ---- notebooks: commit only with outputs cleared ----
+.ipynb_checkpoints/
+# ---- python / OS ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+# ---- credentials ----
+*.json.key
+application_default_credentials.json
+# aggregate model specification (no patient data) is committed
+!model_specification/*.csv

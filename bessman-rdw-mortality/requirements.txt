@@ -1,0 +1,15 @@
+# Analyses were run in Google Colab (2026). Versions below load and resolve all code;
+# for exact reproduction, record the Colab environment with `pip freeze`.
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+statsmodels>=0.14
+scikit-survival>=0.22
+xgboost>=2.0
+shap>=0.44
+matplotlib>=3.8
+ipython>=8.0
+# data extraction (eICU on BigQuery)
+google-cloud-bigquery>=3.11
+db-dtypes>=1.1
